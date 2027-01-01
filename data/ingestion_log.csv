@@ -259,4 +259,5 @@ rate_date,status,rows,message
 2026-12-28,loaded,22,
 2026-12-29,loaded,22,
 2026-12-30,loaded,22,
-2026-12-31,loaded,22,""
+2026-12-31,loaded,22,
+2027-01-01,no_bulletin,0,""
